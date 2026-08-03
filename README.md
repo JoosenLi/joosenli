@@ -13,7 +13,7 @@ My research centers on **deep learning for ultra high field whole-brain, high-re
 - **Deep learning–based reconstruction** from undersampled medical imaging data  
 - **Joint optimization of non-Cartesian trajectories and physics-driven reconstruction**  
 - **Foundation models for brain imaging**  
-- **fMRI-based brain decoding**  
+- **fMRI-based brain encoding/decoding**  
 - Future extensions toward **non-invasive brain–computer interfaces**
 
 ## 💻 Open Science
